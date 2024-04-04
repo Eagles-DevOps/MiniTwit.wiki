@@ -1,7 +1,30 @@
-Welcome to the MiniTwit wiki!!
-<!-- toc depth=3 style="margin-left: 20px;" -->
+[[images/home.png]]
+## Welcome to the new MiniTwit app
 
+## Apps live here:
+### Main app: 
+http://188.166.201.66:15000
 
-Find the available docs on the right side panel --->
+### API service: 
+http://188.166.201.66:15001
 
-<!-- toc depth=3 style="margin-left: 20px;" -->
+### Grafana
+http://188.166.201.66:3000/
+
+### Prometheus
+http://188.166.201.66:15001/metrics
+
+## Folders
+* **docs** documentation
+* **legacy_tests** Python tests as provided from the legacy setup.
+* **minitwit-web-app** The current version of MiniTwit written in Go
+* **tests** The modernised tests written in Go
+
+# Ways of working
+[docs/working-process.md](docs/working-process.md)
+
+# How to: 
+[docs/how-to.md](docs/how-to.md)
+
+# Status page
+[LIVE APP STATUS](http://206.81.24.116/status.html)
