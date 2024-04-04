@@ -1,5 +1,4 @@
 [[images/home.png]]
-## Welcome to the new MiniTwit app
 
 ## Apps live here:
 ### Main app: 
