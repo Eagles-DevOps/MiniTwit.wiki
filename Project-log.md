@@ -314,3 +314,10 @@ I'll just remove this from our docker-compose
 environment:
 	- SQLITEPATH=/usr/src/app/sqlitedb/minitwit.db
 
+
+## SonarQube
+Initial installation and implementation was done locally. Before moving and implementing this in production we realized we can use sonarcloud. Sonar cloud had everything ready to go. 
+
+## CodeClimate
+Initially we were not able to to access CodeClimate due to missing permissions. Eventually we can access CodeClimate as well. Very similar to SonarQube
+
