@@ -28,5 +28,8 @@ http://188.166.201.66:15001/metrics
 # Status page
 [LIVE APP STATUS](http://206.81.24.116/status.html)
 
-#Sonar cube
+# Sonar cube
 [https://sonarcloud.io/project/overview?id=Eagles-DevOps_MiniTwit](https://sonarcloud.io/project/overview?id=Eagles-DevOps_MiniTwit)
+
+# Code Climate
+https://codeclimate.com/github/Eagles-DevOps/MiniTwit
