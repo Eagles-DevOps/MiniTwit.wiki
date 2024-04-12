@@ -14,6 +14,14 @@ considered: Java, C#
 - Comes with an opinionated formatter (gofmt) ensuring code style consistency. This reduces discussions about styling (which does not bring value to the product).
 - It is a language with high developer interest meaning that it will hopefully be ease future recruitment when the application sky-rockets in popularity.
 
+### GORM
+Based on research sharing reasons why to choose GORM instead of GORP.
+Reasons:
+
+Applications like Twitter, Facebook, etc.. all use Relational databases, and most of the MySQL - GORM suited better for that
+GORP is not receiving any support as I saw. The community there is not so active. GORM is being updated.
+I think we will go with a relational database if we need to switch so probably MySQL. for this, we don't need to make any major changes in the DB structure.
+
 ### Software Artifacts
 choice: **docker**
 considered: VMs, linux Packages, LXC, go packages
