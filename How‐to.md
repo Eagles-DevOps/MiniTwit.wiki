@@ -50,3 +50,6 @@ If no envvar is set for MT_BASEURL it defaults to localhost:15001
 
 Be aware:
 Vagrant may complain if go versions look like this 1.18.0 instead of 1.18.
+
+## SonarQube
+Follow the link pasted in the home docs. 
