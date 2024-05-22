@@ -2,7 +2,7 @@
 MSc students reflections (to check in the future):
 https://github.com/search?q=repo%3Aitu-devops%2Flecture_notes%20MSc%20students&type=code
 
-### Programming language (Session 2)
+### Programming language
 choice: **GO**
 considered: Java, C#
 
