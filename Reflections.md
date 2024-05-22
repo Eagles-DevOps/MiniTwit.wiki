@@ -44,6 +44,7 @@ considered: Jenkins, GitLab CI/CD, Bamboo
 - minimal setup, compared to tools such as Jenkins
 - runs on cloud without need of provisioning
 - modern and easy to use UI
+- team members already familiar with the functionalities
 
 ### Artifact registry
 choice: Github Container Registry due to 
