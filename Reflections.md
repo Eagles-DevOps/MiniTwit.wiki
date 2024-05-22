@@ -22,6 +22,9 @@ Applications like Twitter, Facebook, etc.. all use Relational databases, and mos
 GORP is not receiving any support as I saw. The community there is not so active. GORM is being updated.
 I think we will go with a relational database if we need to switch so probably MySQL. for this, we don't need to make any major changes in the DB structure.
 
+### Postgress
+A relational database was chosen also to be compatible with GORM. Popular usage and therefore lots of documentation and how to use it. It is suitable for rigorous enterprise applications which is beneficial for our scaling of the system. 
+
 ### Software Artifacts
 choice: **docker**
 considered: VMs, linux Packages, LXC, go packages
